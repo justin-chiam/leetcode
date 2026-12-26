@@ -48,6 +48,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0169-majority-element](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0217-contains-duplicate/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +58,7 @@
 | [0169-majority-element](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0217-contains-duplicate/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/2351-first-letter-to-appear-twice/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +166,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0217-contains-duplicate/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,4 +179,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0011-container-with-most-water/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
