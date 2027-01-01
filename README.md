@@ -45,6 +45,7 @@
 | [0011-container-with-most-water](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0011-container-with-most-water/) | Medium |
 | [0053-maximum-subarray](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/justin-chiam/leetcode/tree/main/C/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0169-majority-element](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0217-contains-duplicate/) | Easy |
@@ -175,6 +176,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/justin-chiam/leetcode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/justin-chiam/leetcode/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
